@@ -1,0 +1,2 @@
+import { categoryLabel } from '../utils/format.js';
+export function CategoryFilter({ categories, value, onChange }) { return <div className="category-filter" aria-label="Filtrer par catégorie"><button className={value === 'all' ? 'active' : ''} onClick={() => onChange('all')}>Tous</button>{categories.map((category) => <button key={category} className={value === category ? 'active' : ''} onClick={() => onChange(category)}>{categoryLabel(category)}</button>)}</div>; }

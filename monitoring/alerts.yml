@@ -1,0 +1,17 @@
+groups:
+  - name: novamarket
+    rules:
+      - alert: FrontendUnavailable
+        expr: probe_success{instance=~".*frontend.*"} == 0
+        for: 2m
+        labels: { severity: critical }
+        annotations:
+          summary: "Frontend NovaMarket indisponible"
+          description: "Le contrôle HTTP échoue depuis plus de deux minutes."
+      - alert: HighProbeLatency
+        expr: probe_duration_seconds > 2
+        for: 5m
+        labels: { severity: warning }
+        annotations:
+          summary: "Latence HTTP élevée"
+          description: "Le temps de réponse dépasse deux secondes depuis cinq minutes."

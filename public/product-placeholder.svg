@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title description">
+  <title id="title">Image produit indisponible</title>
+  <desc id="description">Illustration de remplacement NovaMarket</desc>
+  <rect width="640" height="640" rx="48" fill="#e7ece8"/>
+  <circle cx="320" cy="280" r="120" fill="#d3e1d8"/>
+  <path d="M230 255h180l-14 180H244l-14-180Z" fill="#f7f9f5" stroke="#28644f" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M275 270v-45c0-25 20-45 45-45s45 20 45 45v45" fill="none" stroke="#28644f" stroke-width="14" stroke-linecap="round"/>
+  <text x="320" y="505" text-anchor="middle" fill="#486457" font-family="Arial, sans-serif" font-size="24" font-weight="700">NOVAMARKET</text>
+</svg>

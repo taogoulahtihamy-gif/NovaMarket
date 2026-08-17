@@ -1,0 +1,8 @@
+title = "Règles Gitleaks NovaMarket"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Documentation et faux exemples"
+paths = ['''docs/''', '''.env.example''']
